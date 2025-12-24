@@ -45,9 +45,9 @@ def create_ui():
     link_label = tk.Label(root, text="this software is available for FREE at ", font=("Helvetica", 10), wraplength=window_width)
     link_label.pack(pady=(20,0))
 
-    link = ttk.Label(root, text="https://github.com/blackwallsentinel/screenswitch", font=tkfont.Font(family="Helvetica", underline=1), cursor="hand2")
+    link = ttk.Label(root, text="https://github.com/blackwallsentinel/true-snooze-monitor", font=tkfont.Font(family="Helvetica", underline=1), cursor="hand2")
     link.pack(pady=(20,0))
-    link.bind("<Button-1>", lambda e: webbrowser.open_new_tab("https://github.com/blackwallsentinel/screenswitch"))
+    link.bind("<Button-1>", lambda e: webbrowser.open_new_tab("https://github.com/blackwallsentinel/true-snooze-monitor"))
 
     done_button = tk.Button(root, text="Done", command=root.destroy, font=("Helvetica", 20))
     done_button.place(x=window_width-100, y=window_height - 105)
